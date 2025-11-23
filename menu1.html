@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ArsMundi – Galeri</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+
+  <style>
+    :root{
+      --primary:#6A4A3C;
+      --secondary:#C7A557;
+      --bg:#fff8ef;
+      --text:#2A1C14;
+    }
+
+    body{
+      font-family:"Georgia", serif;
+      background:var(--bg);
+      color:var(--text);
+    }
+
+    .navbar{
+      background:#fff8ef;
+      border-bottom:2px solid var(--secondary);
+    }
+
+    .logo{
+      font-weight: 700;
+      color: var(--primary);
+      letter-spacing: 1px;
+    }
+
+    .section-title{
+      text-align:center;
+      font-size: 36px;
+      font-weight:700;
+      margin:40px 0 20px;
+      color:var(--primary);
+    }
+
+    .table-custom{
+      background:rgb(255, 255, 255);
+      border-radius:12px;
+      overflow:hidden;
+      border:2px solid #dbc7a1;
+      box-shadow:0 4px 20px rgba(0,0,0,0.08);
+    }
+
+    .table-custom img{
+      width:70px;
+      height:70px;
+      object-fit:cover;
+      border-radius:6px;
+      border:1px solid #d5c2a5;
+    }
+
+    .highlight-row{
+      background:#e8d7ff !important;
+      font-weight:600;
+    }
+
+    .navbar-light .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%280, 0, 0, 0.7%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+    .bg-footer-custom { background-color: #F3E9D7; /* Krem muda */ }
+    .text-main-dark { color: #2A1C14 !important; /* Cokelat Sangat Gelap */ }
+    .text-highlight-custom { color: #B5885C !important; /* Cokelat Emas */ }
+    .footer-logo { height: 40px; margin-right: 10px; vertical-align: middle; }
+
+  </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light">
+  <div class="container">
+    <img src="cupid.png" alt="Ars Mundi Logo" width="70" class="d-inline-block align-text-top">
+    <a class="navbar-brand logo" href="index.html">Ars Mundi</a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+        <li class="nav-item"><a class="nav-link active" href="menu1.html">Galeri</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<!-- TITLE -->
+<h2 class="section-title">Daftar Lukisan Dunia</h2>
+
+
+<!-- TABLE -->
+<div class="container mb-5">
+  <table class="table table-custom">
+    <thead class="table-light">
+      <tr>
+        <th>Gambar</th>
+        <th>Pelukis</th>
+        <th>Nama Lukisan</th>
+        <th>Tahun Dibuat</th>
+        <th>Negara</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td><img src="https://asset.kompas.com/crops/nVgT5UTX_eox2lLZUb2xCrsonWo=/0x158:1354x1061/1200x800/data/photo/2023/01/04/63b476239198d.jpg"></td>
+        <td>Leonardo da Vinci</td>
+        <td>Mona Lisa</td>
+        <td>1503</td>
+        <td>Italia</td>
+      </tr>
+
+      <tr>
+        <td><img src="https://i.pinimg.com/1200x/a8/60/49/a86049fff4ba93bbf1bc6883f6f29019.jpg"></td>
+        <td>Vincent van Gogh</td>
+        <td>The Starry Night</td>
+        <td>1889</td>
+        <td>Belanda</td>
+      </tr>
+
+      <tr>
+        <td><img src="https://i.pinimg.com/1200x/11/0d/82/110d82f9cc994171fcdcf94562658c78.jpg"></td>
+        <td>Johannes Vermeer</td>
+        <td>Girl with a Pearl Earring</td>
+        <td>1665</td>
+        <td>Belanda</td>
+      </tr>
+
+      <tr>
+        <td><img src="https://i.pinimg.com/1200x/89/da/c4/89dac4fc35a56cf45e6f931f1e4773fb.jpg"></td>
+        <td>Salvador Dali</td>
+        <td>The Persistence of Memory</td>
+        <td>1931</td>
+        <td>Spanyol</td>
+      </tr>
+
+      <tr>
+        <td><img src="https://i.pinimg.com/1200x/1f/f8/3d/1ff83d616ab87799300535484dd93313.jpg"></td>
+        <td>Edvard Munch</td>
+        <td>The Scream</td>
+        <td>1893</td>
+        <td>Norwegia</td>
+      </tr>
+
+      <tr>
+        <td><img src="https://images-cdn.ubuy.co.id/64784829da027760435a8de1-the-last-supper-by-leonardo-da-vinci.jpg"></td>
+        <td>Leonardo da Vinci</td>
+        <td>The Last Supper</td>
+        <td>1495-1498</td>
+        <td>Italia</td>
+      </tr>
+
+      <tr>
+        <td><img src="https://cdn.shopify.com/s/files/1/0047/4231/6066/files/The_Night_Watch_by_Rembrandt_van_Rijn_1642_800x.jpg"></td>
+        <td>Rembrandt van Rijn</td>
+        <td>The Night Watch</td>
+        <td>1642</td>
+        <td>Belanda</td>
+      </tr>
+
+      <tr>
+        <td><img src="https://i.pinimg.com/736x/47/62/a2/4762a21b05783375aced91ddb411627f.jpg"></td>
+        <td>John Everett Millais</td>
+        <td>Ophelia</td>
+        <td>1852</td>
+        <td>Inggris</td>
+      </tr>
+
+      <tr>
+        <td><img src="https://i.pinimg.com/1200x/d7/f8/68/d7f868e2e479221c51b6d4e2a4b909c2.jpg"></td>
+        <td>Vincent van Gogh</td>
+        <td>Wheatfield with Crows</td>
+        <td>1890</td>
+        <td>Belanda</td>
+      </tr>
+
+      <tr>
+        <td><img src="https://cdn.thecollector.com/wp-content/uploads/2024/06/claude-monet-water-lilies-know-about.jpg"></td>
+        <td>Claude Monet</td>
+        <td>Water Lilies</td>
+        <td>1897–99</td>
+        <td>Prancis</td>
+      </tr>
+
+    </tbody>
+  </table>
+</div>
+
+<footer class="bg-footer-custom text-main-dark pt-5 pb-2 mt-auto">
+    <div class="container text-center text-md-start">
+        <div class="row text-center text-md-start">
+
+            <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
+                <h5 class="text-uppercase mb-4 font-weight-bold text-highlight-custom">
+                    <img src="cupid.png" alt="Logo Galeri Estetika" class="footer-logo">
+                    Ars Mundi
+                </h5>
+                <p>Jelajahi keindahan dan sejarah seni rupa dunia. Platform edukasi yang menginspirasi kreativitas dan pemahaman mendalam tentang mahakarya lukisan.</p>
+            </div>
+
+            <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+                <h5 class="text-uppercase mb-4 font-weight-bold text-highlight-custom">Koleksi</h5>
+                <p><a href="#" class="text-main-dark text-decoration-none">Lukisan Klasik</a></p>
+                <p><a href="#" class="text-main-dark text-decoration-none">Seniman Modern</a></p>
+                <p><a href="#" class="text-main-dark text-decoration-none">Sejarah Seni</a></p>
+            </div>
+
+            <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3">
+                <h5 class="text-uppercase mb-4 font-weight-bold text-highlight-custom">Tautan Seni</h5>
+                <p><a href="#" class="text-main-dark text-decoration-none">Pameran Virtual</a></p>
+                <p><a href="#about" class="text-main-dark text-decoration-none">Tentang Kami</a></p>
+                <p><a href="#faq" class="text-main-dark text-decoration-none">Interpretasi</a></p>
+                <p><a href="#support" class="text-main-dark text-decoration-none">Dukungan</a></p>
+            </div>
+
+            <div class="col-md-5 col-lg-3 col-xl-3 mx-auto mt-3">
+                <h5 class="text-uppercase mb-4 font-weight-bold text-highlight-custom">Kontak Galeri</h5>
+                
+                <div class="d-flex align-items-start mb-2 text-main-dark">
+                    <i class="bi bi-geo-alt-fill me-3 mt-1"></i> 
+                    <p class="mb-0">Pusat Kreativitas, Jakarta</p>
+                </div>
+                
+                <div class="d-flex align-items-start mb-2 text-main-dark">
+                    <i class="bi bi-envelope-fill me-3 mt-1"></i>
+                    <p class="mb-0">contact@arsmundi.com</p>
+                </div>
+                
+                <div class="d-flex align-items-start mb-2 text-main-dark">
+                    <i class="bi bi-phone-fill me-3 mt-1"></i>
+                    <p class="mb-0">+62 21 1234 5678</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<div class="p-3 bg-footer-custom text-center">
+    <small class="text-main-dark">
+        &copy; 2025 Ars Mundi. Hak Cipta Dilindungi. <span class="text-highlight-custom">Karya Seni dan Warisan Budaya Dunia.</span>
+    </small>
+</div>
+
+<!-- BOOTSTRAP JS FIX -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
